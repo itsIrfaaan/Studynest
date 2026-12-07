@@ -8,7 +8,7 @@ const App = () => (
       <Outlet />
     </main>
     <footer className="border-t border-slate-200 py-4 text-center text-xs text-slate-400">
-      StudyNest · React + Vite + Tailwind + Firebase Auth
+      StudyNest · Made by Irfan
     </footer>
   </div>
 );
